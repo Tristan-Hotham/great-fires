@@ -1,3 +1,5 @@
+> **Release note, 16 December 2026.** The study’s CC BY-SA 4.0 notice excludes data/towns_domesday1086.csv. That separate table uses Hull Domesday Project data, credited to J. J. N. Palmer, George Slater and the University of Hull, under CC BY-NC-SA 4.0. Original code is MIT. See [LICENCES.md](LICENCES.md) for component terms. The methods below describe the original study.
+
 # Great Fires
 
 Before 1900 many English and Welsh towns burned, and several were rebuilt in brick and stone as handsome Georgian towns. Did the towns that burned rebuild bigger? An open record of great town fires read from Wikipedia, compared with Domesday Book, the historical town tables, Census 2021 and ONS household income.
